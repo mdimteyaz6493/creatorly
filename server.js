@@ -38,12 +38,14 @@ const io = new Server(server, {
   },
 });
 
-app.use(
-  cors({
-    origin: "http://localhost:5173",
-    credentials: true,
-  })
-);
+app.use(cors({
+  origin: [
+    "http://localhost:5173",
+    "https://creatorlify.netlify.app",
+  ],
+  credentials: true,
+}));
+
 
 app.use(express.json());
 
